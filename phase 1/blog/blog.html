@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Blog UI</title>
+    <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+
+  <nav class="navbar">
+        <div class="logo">My Blog</div>
+        <div class="nav-links">
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        
+        <div class="blog-section">
+
+            <div class="blog-card">
+                <img src="Screenshot 2026-02-15 223954.png" alt="Blog Image">
+                <h2>Lifestyle blog: Hello Sunshine</h2>
+                <p>With high-quality photography and a stylish design, Hello Sunshine brings a smile to every 
+readers face. Brittney Lennartsson begins each blog post with a warm greeting ("Hello Sunshines!")
+and provides a glimpse into her life in Florida and her travels across the world. 
+               </p>
+                <button class="toggle-btn">Read More</button>
+            </div>
+
+            <div class="blog-card">
+                <img src="Screenshot 2026-02-15 224746.png" alt="Blog Image">
+                <h2>Sports blog: Tobias Becs</h2>
+                <p>As an award-winning content creator and Guinness World Record holder, football player
+         Tobias Becs continues to deliver with a unique approach to his “News” blog. It not only contains 
+         brief notes about his daily life but also vlogs and photo galleries. Every post is light on words, 
+         if they contain any at all. Tobias instead uses his blog as a place to centralize and promote existing 
+         videos, social posts and products..</p>
+                <button class="toggle-btn">Read More</button>
+            </div>
+
+            <div class="blog-card">
+                <img src="Screenshot 2026-02-15 224707.png" alt="Blog Image">
+                <h2>Wedding blog: Hair Comes the Bride</h2>
+                <p>When it comes to blogs like this one, you have to give readers a reason to trust the advice 
+    you’re doling out. Social proof, which refers to the influence of positive feedback and actions from others,
+     goes a long way to establish this trust. Hair Comes the Bride includes three types of social proof at the bottom
+     of each post: number of views, comments and likes.</p>
+                <button class="toggle-btn">Read More</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+        document.querySelectorAll('.toggle-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const card = this.closest('.blog-card');
+                card.classList.toggle('expanded');
+                this.textContent = card.classList.contains('expanded') ? 'Read Less' : 'Read More';
+            });
+        });
+    </script>
+
+    <footer>
+        <p>© 2026 My Blog | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

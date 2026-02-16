@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login / Signup</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-title">TEKLEARN</div>
+    <div class="nav-buttons">
+        <button class="nav-btn login-nav-btn" id="loginBtn">Login</button>
+        <button class="nav-btn signup-nav-btn" id="signupBtn">Signup</button>
+    </div>
+</nav>
+
+<div class="container">
+    <div class="form-box">
+
+        <form id="loginForm">
+            <h2>Login</h2>
+
+            <div class="input-group">
+                <label>Email</label>
+                <input type="text" id="loginEmail">
+                <small class="error"></small>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" id="loginPassword">
+                <small class="error"></small>
+            </div>
+
+            <div class="forgot-password">
+                <a href="#" id="forgotPasswordLink">Forgot Password?</a>
+            </div>
+
+            <button type="submit" class="submit-btn">Login</button>
+        </form>
+
+        <form id="signupForm" class="hidden">
+            <h2>Signup</h2>
+
+            <div class="input-group">
+                <label>Username</label>
+                <input type="text" id="signupUsername">
+                <small class="error"></small>
+            </div>
+
+            <div class="input-group">
+                <label>Email</label>
+                <input type="text" id="signupEmail">
+                <small class="error"></small>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" id="signupPassword">
+                <small class="error"></small>
+            </div>
+
+            <button type="submit" class="submit-btn">Signup</button>
+        </form>
+
+    </div>
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>
